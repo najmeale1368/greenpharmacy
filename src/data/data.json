@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "123456",
+      "name": "Admin User",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFkbWluIiwiaWQiOjEsImV4cCI6MTcwMDAwMDAwMH0.N2XEh8yGJrK5fHtCzY5J2b4C1G8PvScpU2TTsA7U6eA"
+    },
+    {
+      "id": 2,
+      "username": "ali",
+      "password": "password",
+      "name": "Ali Reza",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFsaSIsImlkIjoyLCJleHAiOjE3MDAwMDAwMDB9.Kg_gkttcM0YOVoDLo1Wn4Adug0SuHRPzC2bmBDoETPY"
+    }
+  ]
+}

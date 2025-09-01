@@ -1,0 +1,9 @@
+.home{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    .hometext{
+        color: rgb(17, 110, 59);
+    }
+}
